@@ -1,0 +1,12 @@
+{
+  "name": "sudha-wt-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "build": "rm -rf dist && mkdir -p dist && cp index.html style.css script.js dist/ && cp -r assets dist/",
+    "lint": "node --check script.js"
+  }
+}

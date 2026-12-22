@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudha — Web Tech Portfolio</title>
+    <meta
+      name="description"
+      content="Web technology portfolio of Sudha (01FE25BCS309, Roll No 528, 3rd Sem), aspiring full stack developer showcasing HTML, CSS, JavaScript, Node.js, Express, React.js, SQL, assignments, and SmartBill."
+    />
+    <meta property="og:title" content="Sudha — Web Tech Portfolio" />
+    <meta
+      property="og:description"
+      content="Web technology portfolio of Sudha (01FE25BCS309, Roll No 528, 3rd Sem), aspiring full stack developer showcasing HTML, CSS, JavaScript, Node.js, Express, React.js, SQL, assignments, and SmartBill."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Hairline -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Sticky 3-Zone Header -->
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a href="#/" class="brand-mark" data-route="home">Sudha</a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#/about" class="nav-link" data-route="about">About</a>
+          <a href="#/learning" class="nav-link" data-route="learning">Learning</a>
+          <a href="#/assignments" class="nav-link" data-route="assignments">Assignments</a>
+          <a href="#/skills" class="nav-link" data-route="skills">Skills</a>
+          <a href="#/projects" class="nav-link" data-route="projects">Projects</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#/contact" class="btn-header-cta" data-route="contact">Contact</a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="btn-mobile-menu"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg id="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+            <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+        <div class="mobile-nav-list">
+          <a href="#/" class="mobile-nav-link" data-route="home">Home</a>
+          <a href="#/about" class="mobile-nav-link" data-route="about">About Me</a>
+          <a href="#/learning" class="mobile-nav-link" data-route="learning">Learning</a>
+          <a href="#/assignments" class="mobile-nav-link" data-route="assignments">Assignments</a>
+          <a href="#/skills" class="mobile-nav-link" data-route="skills">Skills</a>
+          <a href="#/projects" class="mobile-nav-link" data-route="projects">Projects</a>
+          <a href="#/contact" class="mobile-nav-link" data-route="contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content Views -->
+    <main class="site-main">
+      <!-- ==================== HOME PAGE ==================== -->
+      <section id="page-home" class="page-section is-active" aria-label="Home">
+        <div class="container hero-section" id="hero-section">
+          <div class="hero-grid">
+            <div class="hero-left">
+              <div>
+                <p class="hero-kicker">WEB TECH PORTFOLIO</p>
+                <div class="hero-headline-wrap">
+                  <h1 class="hero-title">Welcome to my portfolio</h1>
+                </div>
+                <p class="hero-lead">
+                  Hello! I'm Sudha, an aspiring full stack developer . I enjoy works which utilizes HTML, CSS, JavaScript, and frameworks like React.js to build dynamic front-end experiences, while also working with Node.js and Express for server-side functionality.
+                </p>
+                <div class="hero-cta-row">
+                  <a href="#/projects" class="btn-primary" data-route="projects">
+                    <span>Project</span>
+                    <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                      <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                  </a>
+                  <a href="#/about" class="btn-ghost" data-route="about">
+                    <span>About me</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="hero-meta-bar">
+                <span class="usn tabular-nums">01FE25BCS309</span>
+                <span aria-hidden="true">·</span>
+                <span class="font-mono tabular-nums">Roll No 528</span>
+                <span aria-hidden="true">·</span>
+                <span>3rd Sem</span>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <div class="hero-portrait-frame">
+                <div id="hero-portrait-parallax" class="hero-portrait-parallax">
+                  <img
+                    src="assets/images/SUDHA_PHOTO_ff27ffc5.jpeg"
+                    alt="Sudha portrait"
+                    class="hero-portrait-img"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Infinite Marquee Divider -->
+        <div class="marquee-wrapper" aria-hidden="true">
+          <div id="marquee-track" class="marquee-track"></div>
+        </div>
+
+        <!-- Call to action(CTA) Directory -->
+        <div class="container cta-directory">
+          <div class="section-head-row reveal">
+            <h2 class="section-heading">Call to action(CTA)</h2>
+            <a href="#/skills" class="btn-text-accent" data-route="skills">
+              <span>Skills</span>
+              <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+          <div id="home-cta-list" class="cta-list"></div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT PAGE ==================== -->
+      <section id="page-about" class="page-section" aria-label="About Me">
+        <div class="container page-shell">
+          <div class="page-header">
+            <p class="page-kicker">WEB TECH PORTFOLIO</p>
+            <h1 class="page-title">About Me</h1>
+          </div>
+
+          <div class="about-grid">
+            <aside class="about-aside reveal">
+              <div class="about-portrait-box">
+                <img
+                  src="assets/images/SUDHA_PHOTO_ff27ffc5.jpeg"
+                  alt="Sudha"
+                  class="about-portrait-img"
+                />
+              </div>
+
+              <div class="detail-list">
+                <div class="detail-item">
+                  <p class="detail-label">Name</p>
+                  <p class="detail-value-lg">Sudha</p>
+                </div>
+                <div class="detail-item">
+                  <p class="detail-label">USN</p>
+                  <p class="detail-value font-mono tabular-nums">01FE25BCS309</p>
+                </div>
+                <div class="detail-item">
+                  <p class="detail-label">Roll No</p>
+                  <p class="detail-value font-mono tabular-nums">528</p>
+                </div>
+                <div class="detail-item">
+                  <p class="detail-label">Semester</p>
+                  <p class="detail-value">3rd Sem</p>
+                </div>
+              </div>
+            </aside>
+
+            <div class="about-body">
+              <div class="about-paragraphs">
+                <p class="about-lead reveal">
+                  I'm passionate about web development, eager to learn and explore the latest technologies. I have a background in front-end development where I use HTML, CSS, JavaScript, and React to build responsive user interfaces. Additionally, on the back-end, I utilize Node.js and Express.js, along with SQL databases, to manage data efficiently.
+                </p>
+                <p class="about-prose reveal">
+                  I am at the beginning level with front-end technologies like HTML, CSS, JavaScript, and React, as well as back-end tools like Node.js and Express.js. However, I have an intermediate level of proficiency in SQL .
+                </p>
+                <p class="about-prose reveal">
+                  I have experience using Git for version control, VS Code as my primary code editor, and Node.js as a runtime environment for server-side JavaScript. I work with HTML for web page structure and JavaScript for interactivity. For front-end development, I leverage React.js as a library.
+                </p>
+              </div>
+
+              <div class="next-page-cta reveal">
+                <div>
+                  <p class="next-page-prompt">Click to view my learnings:</p>
+                  <p class="next-page-label">learnings</p>
+                </div>
+                <a href="#/learning" class="btn-primary" data-route="learning">
+                  <span>Learnings</span>
+                  <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== LEARNING PAGE ==================== -->
+      <section id="page-learning" class="page-section" aria-label="Learning">
+        <div class="container page-shell">
+          <div class="page-header page-header--tabs">
+            <p class="page-kicker">Learning</p>
+            <h1 id="learning-heading" class="page-title">Learning</h1>
+            <div id="learning-tabs" class="tab-bar" role="tablist" aria-label="Learning topics"></div>
+          </div>
+          <div id="learning-content" class="tab-panel"></div>
+        </div>
+      </section>
+
+      <!-- ==================== ASSIGNMENTS PAGE ==================== -->
+      <section id="page-assignments" class="page-section" aria-label="Assignments">
+        <div class="container page-shell">
+          <div class="page-header page-header--tabs">
+            <p class="page-kicker">Course Evaluations</p>
+            <h1 class="page-title">Assignments</h1>
+            <div id="assignment-tabs" class="tab-bar" role="tablist" aria-label="Assignment Evaluations"></div>
+          </div>
+          <div id="assignment-content" class="tab-panel"></div>
+          <div class="next-page-cta reveal">
+            <div>
+              <p class="next-page-prompt">Click to view skills:</p>
+              <p class="next-page-label">skills</p>
+            </div>
+            <a href="#/skills" class="btn-primary" data-route="skills">
+              <span>Skills</span>
+              <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS PAGE ==================== -->
+      <section id="page-skills" class="page-section" aria-label="Skills">
+        <div class="container page-shell">
+          <div class="page-header">
+            <p class="page-kicker">Technical Foundation</p>
+            <h1 class="page-title">Skills</h1>
+          </div>
+          <div id="skills-list" class="skills-list"></div>
+          <div class="next-page-cta reveal">
+            <div>
+              <p class="next-page-prompt">Click to view Projects :</p>
+              <p class="next-page-label">Projects</p>
+            </div>
+            <a href="#/projects" class="btn-primary" data-route="projects">
+              <span>Projects</span>
+              <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS PAGE (SmartBill) ==================== -->
+      <section id="page-projects" class="page-section" aria-label="Projects">
+        <div class="container page-shell">
+          <div class="page-header">
+            <p class="page-kicker page-kicker--meta">
+              <span class="accent">Web Technology (WT)</span>
+              <span aria-hidden="true">·</span>
+              <span>Desktop-Based Application</span>
+            </p>
+            <h1 class="page-title page-title--project">
+              SmartBill – Offline Shop Billing and Inventory Management System
+            </h1>
+          </div>
+
+          <div id="projects-content"></div>
+
+          <div class="next-page-cta reveal">
+            <div>
+              <p class="next-page-prompt">Click to view my contact :</p>
+              <p class="next-page-label">Contact</p>
+            </div>
+            <a href="#/contact" class="btn-primary" data-route="contact">
+              <span>Contact</span>
+              <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT PAGE ==================== -->
+      <section id="page-contact" class="page-section" aria-label="Contact">
+        <div class="container page-shell">
+          <div class="page-header">
+            <p class="page-kicker">Sudha</p>
+            <h1 class="page-title">Contact</h1>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-left reveal">
+              <p class="font-display" style="font-size:1.875rem;font-weight:600;letter-spacing:-0.025em">Sudha</p>
+              <p style="font-size:0.875rem;color:var(--ink-muted);margin-top:0.75rem">WEB TECH PORTFOLIO</p>
+            </div>
+
+            <div class="contact-right contact-list">
+              <div class="contact-row reveal">
+                <span style="font-size:0.875rem;color:var(--ink-subtle)">Name</span>
+                <span class="font-display" style="font-size:1.25rem;font-weight:600">Sudha</span>
+              </div>
+              <div class="contact-row reveal">
+                <span style="font-size:0.875rem;color:var(--ink-subtle)">USN</span>
+                <span class="font-mono tabular-nums" style="font-size:1rem;font-weight:500">01FE25BCS309</span>
+              </div>
+              <div class="contact-row reveal">
+                <span style="font-size:0.875rem;color:var(--ink-subtle)">Roll No</span>
+                <span class="font-mono tabular-nums" style="font-size:1rem;font-weight:500">528</span>
+              </div>
+              <div class="contact-row reveal">
+                <span style="font-size:0.875rem;color:var(--ink-subtle)">Semester</span>
+                <span style="font-size:1rem;font-weight:500">3rd Sem</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--hairline)" class="reveal">
+            <a href="#/projects" class="btn-text-accent" data-route="projects">
+              <span>Explore SmartBill project</span>
+              <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-text">Web Technology</p>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-nav--prev" aria-label="Previous image">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+
+      <button type="button" id="lightbox-next" class="lightbox-nav lightbox-nav--next" aria-label="Next image">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+
+      <div class="lightbox-dialog">
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+        </div>
+        <div class="lightbox-meta">
+          <span id="lightbox-caption"></span>
+          <span id="lightbox-counter" class="lightbox-counter tabular-nums"></span>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
